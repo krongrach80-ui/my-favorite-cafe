@@ -90,7 +90,7 @@ export default function About() {
               position: 'relative'
             }}>
               <img
-                src="/images/about.png"
+                src={`${import.meta.env.BASE_URL}images/about.png`}
                 alt="บรรยากาศภายในร้าน Bloom & Brew สระบุรี"
                 style={{ width: '100%', height: '420px', objectFit: 'cover', display: 'block' }}
               />

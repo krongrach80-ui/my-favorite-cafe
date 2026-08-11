@@ -20,7 +20,7 @@ export default function Menu({ onAddToCart, onShowToast }) {
       category: 'Specialty Coffee',
       price: 125,
       priceFormatted: '฿125',
-      image: '/images/menu_dirty.png',
+      image: `${import.meta.env.BASE_URL}images/menu_dirty.png`,
       tag: '🔥 Signature Top 1',
       description: 'กาแฟเอสเพรสโซช็อตเข้มข้นสกัดสไตล์ Ristretto ราดลงบนนมสดเย็นจัดสูตรเข้มข้น หอม มัน กลมกล่อมลงตัว',
       details: {
@@ -36,7 +36,7 @@ export default function Menu({ onAddToCart, onShowToast }) {
       category: 'Non-Coffee & Tea',
       price: 135,
       priceFormatted: '฿135',
-      image: '/images/menu_matcha.png',
+      image: `${import.meta.env.BASE_URL}images/menu_matcha.png`,
       tag: '⭐ Must Try',
       description: 'ชาเขียวมัทฉะเกรดพิธีชงชาจากเมืองอูจิ ประเทศญี่ปุ่น ตีสดชามต่อชาม ผสมผสานกับนมสดอย่างพอดี',
       details: {
@@ -52,7 +52,7 @@ export default function Menu({ onAddToCart, onShowToast }) {
       category: 'French Pastry',
       price: 95,
       priceFormatted: '฿95',
-      image: '/images/menu_croissant.png',
+      image: `${import.meta.env.BASE_URL}images/menu_croissant.png`,
       tag: '🥐 Fresh Baked',
       description: 'ครัวซองต์เนยแท้ AOP จากฝรั่งเศส อบสดใหม่ทุกเช้า แป้งกรอบนอกนุ่มใน เป็นชั้นสวยงาม เสิร์ฟพร้อมเนยสด',
       details: {

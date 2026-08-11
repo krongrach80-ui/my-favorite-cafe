@@ -19,7 +19,7 @@ export default function Hero() {
         zIndex: 0
       }}>
         <img
-          src="/images/hero.png"
+          src={`${import.meta.env.BASE_URL}images/hero.png`}
           alt="Bloom & Brew Cafe Atmosphere"
           style={{
             width: '100%',
